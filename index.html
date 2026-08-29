@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f766e" />
+    <title>Aarambh — Safe digital onboarding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Aarambh home"><span>🛡️</span> Aarambh</a>
+        <button class="quiet-button" id="pauseButton" type="button">⏸ Pause & return later</button>
+      </header>
+
+      <section class="progress-wrap" aria-label="Onboarding progress">
+        <div class="progress-label"><span id="stepLabel">Welcome</span><span id="progressCount">Step 1 of 5</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </section>
+
+      <section class="content-card" id="app" aria-live="polite"></section>
+
+      <aside class="help-dock" id="helpDock">
+        <button class="help-trigger" id="helpButton" type="button" aria-expanded="false">💬 <span>Need help?</span></button>
+        <div class="help-panel" id="helpPanel" hidden>
+          <strong>Hi, I’m Saathi 👋</strong>
+          <p>I can explain this step in simple words. Choose what works best for you.</p>
+          <div class="guide-actions">
+            <button type="button" data-guide="read">📖 Read</button>
+            <button type="button" data-guide="listen">🎧 Listen</button>
+            <button type="button" data-guide="watch">▶ Watch</button>
+          </div>
+        </div>
+      </aside>
+      <div id="googleTranslateElement" aria-hidden="true"></div>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
